@@ -1,0 +1,4 @@
+HOTEL ROOM BOOKING MODULE
+1. Customer enters check-in date.
+2. Customer enters check-out date.
+3.System checks room availability.
